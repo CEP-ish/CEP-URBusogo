@@ -1,0 +1,75 @@
+html, body {
+margin:0;
+padding:0;
+}
+
+h2 {
+margin:0;
+padding:0;
+}
+#help-container {
+width: 760px;
+margin:auto;
+color:white;
+}
+#menu {
+background-color:orange;
+
+height:35px;
+font-size:24px;
+float:left;
+width:760px;
+}
+#menu ul {
+list-style: none;
+margin: 0;
+padding:0;
+height:35px
+
+}
+
+#menu li {
+float:left;
+margin: 0 1.00em;
+}
+#header  {
+background-color:pink;
+height: 50px;
+font-size:24px;
+clear:both;
+}
+
+#sidebar-a  {
+float:right;
+
+background-color:rgb(255,250,125);
+background-image:url(logo.jpg)
+width 400px;
+height:350px;
+}
+#content {
+float:center;
+background-color:rgb(255, 225, 255);;
+font-size: 24px;
+}
+
+.footer {
+background-color: #3dfa3d;
+height: 50px;
+font-size:24px;
+clear:both;
+}
+
+#footer     {
+clear:both;
+background-color:orange;
+width:200px;
+font-size:8px;
+float:right;
+
+}
+#comment {
+background-color:rgb(1,250,255);
+width:200px;
+font-size:18px;
+float:left; }

@@ -1,0 +1,20 @@
+<?php
+// ubufasha.php
+
+// Check if form was submitted and comment exists
+if (isset($_GET['Comment']) && !empty(trim($_GET['Comment']))) {
+    $comment = htmlspecialchars(trim($_GET['Comment']));
+
+    // Display the comment
+    echo "<h2>Thank you for your comment!</h2>";
+    echo "<p><strong>Your comment:</strong> " . $comment . "</p>";
+
+    // Optional: Save comment to a text file
+    $file = fopen("comments.txt", "a");
+    fwrite($file, date("Y-m-d H:i:s") . " - " . $comment . "\n");
+    fclose($file);
+
+} else {
+    echo "<h2>No comment received.</h2>";
+}
+?>
